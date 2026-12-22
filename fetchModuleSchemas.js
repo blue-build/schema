@@ -15,8 +15,8 @@ for (const module of modules) {
     if (module.tsp === "") continue
 
     // Useful for testing modules on other branches
-    const url = module.tsp.replace("/main/", "/refs/heads/oneof-fix/")
-    // const url = module.tsp
+    // const url = module.tsp.replace("/main/", "/refs/heads/oneof-fix/")
+    const url = module.tsp
     console.log(url)
     const res = await fetch(url)
     let text = await res.text()
