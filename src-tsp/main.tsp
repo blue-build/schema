@@ -302,7 +302,11 @@ model RecipeV2SpecToolVersions {
 model RecipeV2SpecIso {
   /**
    * The label to give the ISO.
+   *
+   * image-builder uses this as the ISO volume ID, so it must match
+   * `^[A-Za-z0-9_.-]{1,32}$`.
    */
+  @extension("pattern", "^[A-Za-z0-9_.-]{1,32}$")
   label: string;
 
   /**
