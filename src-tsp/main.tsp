@@ -354,7 +354,6 @@ union ModuleEntry {
 }
 
 @jsonSchema("module-v1.json")
-@oneOf
 union Module {
   RepoModule,
   CustomModule,
