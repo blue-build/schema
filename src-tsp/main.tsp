@@ -160,6 +160,11 @@ model RecipeV2 {
    * ```
    */
   modules: Array<ModuleEntry>;
+
+  /**
+   * A list of mounts that will be mounted in each RUN stage.
+   */
+  mounts?: Array<Mount>;
 }
 
 @extension("additionalProperties", false)
