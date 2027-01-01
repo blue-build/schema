@@ -547,7 +547,6 @@ model MountTmpFs {
 
 enum MountCacheSharing {
   Shared: "shared",
-  Private: "private",
   Locked: "locked",
 }
 
